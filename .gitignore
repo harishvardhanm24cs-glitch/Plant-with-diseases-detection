@@ -1,0 +1,87 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+kaggle.json
+.kaggle/
+
+# Datasets (raw & large extracted data)
+customer-churn/data/*
+!customer-churn/data/.gitkeep
+plant-disease/data/*
+!plant-disease/data/.gitkeep
+plant-disease-v2/data/
+
+# Local user-supplied 30-species folders (excluded from public redistribution)
+almond/
+aloevera/
+banana/
+Cherry/
+chilli/
+coconut/
+Coffee-plant/
+Cucumber/
+delima/
+jagung/
+jambu_batu/
+jeruk_bali/
+kakao/
+kamboja/
+kelor/
+mango/
+okra/
+papaya/
+pineapple/
+putri-malu/
+sawi/
+singkong/
+sorgum/
+soyabean/
+sugarcane/
+sunflower/
+tobacco/
+tomato/
+wheat/
+zaitun/
+
+# Large model artifacts, backups & release archives
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.onnx
+*.pt
+*.pth
+customer-churn/models/*
+!customer-churn/models/.gitkeep
+plant-disease/models/*
+!plant-disease/models/.gitkeep
+plant-disease-v2/models/
+backups/
+submission/*.zip
+.pytest_cache/
+*/.pytest_cache/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

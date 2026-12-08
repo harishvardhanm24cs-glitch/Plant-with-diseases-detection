@@ -1,0 +1,196 @@
+{
+  "test_count": 8145,
+  "num_classes": 38,
+  "selected_model": "resnet50",
+  "custom_cnn": {
+    "accuracy": 0.9552,
+    "macro_f1": 0.9344,
+    "weighted_f1": 0.956,
+    "top_errors": [
+      {
+        "actual": "Pepper,_bell___healthy",
+        "predicted": "Raspberry___healthy",
+        "count": 24
+      },
+      {
+        "actual": "Tomato___Early_blight",
+        "predicted": "Tomato___Septoria_leaf_spot",
+        "count": 19
+      },
+      {
+        "actual": "Pepper,_bell___healthy",
+        "predicted": "Cherry_(including_sour)___healthy",
+        "count": 19
+      },
+      {
+        "actual": "Tomato___Target_Spot",
+        "predicted": "Tomato___Septoria_leaf_spot",
+        "count": 17
+      },
+      {
+        "actual": "Pepper,_bell___Bacterial_spot",
+        "predicted": "Tomato___Septoria_leaf_spot",
+        "count": 15
+      },
+      {
+        "actual": "Tomato___Target_Spot",
+        "predicted": "Tomato___Spider_mites Two-spotted_spider_mite",
+        "count": 14
+      },
+      {
+        "actual": "Corn_(maize)___Northern_Leaf_Blight",
+        "predicted": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "count": 13
+      },
+      {
+        "actual": "Grape___Black_rot",
+        "predicted": "Grape___Esca_(Black_Measles)",
+        "count": 13
+      },
+      {
+        "actual": "Tomato___Late_blight",
+        "predicted": "Potato___Late_blight",
+        "count": 12
+      },
+      {
+        "actual": "Soybean___healthy",
+        "predicted": "Raspberry___healthy",
+        "count": 12
+      }
+    ]
+  },
+  "resnet50": {
+    "accuracy": 0.9843,
+    "macro_f1": 0.9816,
+    "weighted_f1": 0.9843,
+    "top_errors": [
+      {
+        "actual": "Tomato___Early_blight",
+        "predicted": "Tomato___Target_Spot",
+        "count": 13
+      },
+      {
+        "actual": "Tomato___Target_Spot",
+        "predicted": "Tomato___healthy",
+        "count": 12
+      },
+      {
+        "actual": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "predicted": "Tomato___Spider_mites Two-spotted_spider_mite",
+        "count": 11
+      },
+      {
+        "actual": "Tomato___Bacterial_spot",
+        "predicted": "Tomato___Target_Spot",
+        "count": 11
+      },
+      {
+        "actual": "Pepper,_bell___Bacterial_spot",
+        "predicted": "Pepper,_bell___healthy",
+        "count": 7
+      },
+      {
+        "actual": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "predicted": "Corn_(maize)___Northern_Leaf_Blight",
+        "count": 7
+      },
+      {
+        "actual": "Corn_(maize)___Northern_Leaf_Blight",
+        "predicted": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "count": 6
+      },
+      {
+        "actual": "Tomato___Spider_mites Two-spotted_spider_mite",
+        "predicted": "Tomato___Target_Spot",
+        "count": 5
+      },
+      {
+        "actual": "Tomato___Early_blight",
+        "predicted": "Tomato___Bacterial_spot",
+        "count": 5
+      },
+      {
+        "actual": "Tomato___Spider_mites Two-spotted_spider_mite",
+        "predicted": "Tomato___healthy",
+        "count": 3
+      }
+    ]
+  },
+  "h5_verification": {
+    "h5_path": "D:\\intern project\\plant-disease\\models\\plantdiseasemodel.h5",
+    "size_mb": 92.44,
+    "fresh_process_output": "RELOAD_OK (None, 38) 0.0"
+  },
+  "ten_random_predictions": [
+    {
+      "rel_path": "Cherry_(including_sour)___healthy/3465ffb4-8097-454b-a471-f572fdc1da00___JR_HL 9664.JPG",
+      "actual": "Cherry_(including_sour)___healthy",
+      "predicted": "Cherry_(including_sour)___healthy",
+      "confidence": 1.0,
+      "correct": true
+    },
+    {
+      "rel_path": "Tomato___Late_blight/a6876e29-dc0f-4716-bd3c-eedc9f45cf70___GHLB_PS Leaf 41 Day 18.jpg",
+      "actual": "Tomato___Late_blight",
+      "predicted": "Tomato___Late_blight",
+      "confidence": 0.9999,
+      "correct": true
+    },
+    {
+      "rel_path": "Cherry_(including_sour)___healthy/77df2a22-77fe-4617-83c4-f37e1776e225___JR_HL 9665.JPG",
+      "actual": "Cherry_(including_sour)___healthy",
+      "predicted": "Cherry_(including_sour)___healthy",
+      "confidence": 1.0,
+      "correct": true
+    },
+    {
+      "rel_path": "Strawberry___Leaf_scorch/d9f64df2-e244-4580-a643-f2cebc13c034___RS_L.Scorch 0874.JPG",
+      "actual": "Strawberry___Leaf_scorch",
+      "predicted": "Strawberry___Leaf_scorch",
+      "confidence": 1.0,
+      "correct": true
+    },
+    {
+      "rel_path": "Pepper,_bell___healthy/6e418c92-e6e2-46c9-b1fb-96f3e87c2bb2___JR_HL 8616.JPG",
+      "actual": "Pepper,_bell___healthy",
+      "predicted": "Pepper,_bell___healthy",
+      "confidence": 1.0,
+      "correct": true
+    },
+    {
+      "rel_path": "Pepper,_bell___healthy/25586e4c-0cba-4db9-8bab-4a6353f097e9___JR_HL 8335.JPG",
+      "actual": "Pepper,_bell___healthy",
+      "predicted": "Pepper,_bell___healthy",
+      "confidence": 0.9849,
+      "correct": true
+    },
+    {
+      "rel_path": "Tomato___Bacterial_spot/fb703e38-2ea0-468f-9958-0f88be8e1fb0___GCREC_Bact.Sp 3126.JPG",
+      "actual": "Tomato___Bacterial_spot",
+      "predicted": "Tomato___Bacterial_spot",
+      "confidence": 1.0,
+      "correct": true
+    },
+    {
+      "rel_path": "Cherry_(including_sour)___healthy/c6ea1d38-a31a-470f-8b41-21198c7863eb___JR_HL 4188.JPG",
+      "actual": "Cherry_(including_sour)___healthy",
+      "predicted": "Cherry_(including_sour)___healthy",
+      "confidence": 1.0,
+      "correct": true
+    },
+    {
+      "rel_path": "Grape___Black_rot/bd1b82f6-2438-4204-9a6a-3a0b335172d1___FAM_B.Rot 3310.JPG",
+      "actual": "Grape___Black_rot",
+      "predicted": "Grape___Black_rot",
+      "confidence": 0.9816,
+      "correct": true
+    },
+    {
+      "rel_path": "Tomato___Spider_mites Two-spotted_spider_mite/c4818d08-af45-4d23-a12e-2b84b09b5dbb___Com.G_SpM_FL 1337.JPG",
+      "actual": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "predicted": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "confidence": 1.0,
+      "correct": true
+    }
+  ]
+}

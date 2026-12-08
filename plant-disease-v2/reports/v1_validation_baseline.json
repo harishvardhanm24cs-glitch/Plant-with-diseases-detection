@@ -1,0 +1,72 @@
+{
+  "split": "splits/val.csv",
+  "total_val_images": 7981,
+  "overall_species": {
+    "count": 7981,
+    "species_accuracy": 0.7048,
+    "species_macro_f1_present_classes": 0.2819
+  },
+  "v1_supported_species_subset": {
+    "count": 6051,
+    "species_accuracy": 0.9296,
+    "species_macro_f1_present_classes": 0.9077
+  },
+  "new_v2_unsupported_species_subset": {
+    "count": 1930,
+    "species_accuracy": 0.0,
+    "species_macro_f1_present_classes": 0.0,
+    "forced_conf_ge_0_70": 1341,
+    "forced_conf_ge_0_90": 925
+  },
+  "species_only_images": {
+    "count": 2221,
+    "species_accuracy": 0.0275,
+    "species_macro_f1_present_classes": 0.0086
+  },
+  "disease_labelled_images": {
+    "count": 5760,
+    "species_accuracy": 0.966,
+    "species_macro_f1_present_classes": 0.9469,
+    "disease_accuracy": 0.9526,
+    "disease_macro_f1_present_classes": 0.9247,
+    "joint_species_disease_accuracy": 0.9443
+  },
+  "by_source": {
+    "plantdoc": {
+      "species": {
+        "count": 327,
+        "species_accuracy": 0.4128,
+        "species_macro_f1_present_classes": 0.2397
+      },
+      "disease": {
+        "count": 327,
+        "disease_accuracy": 0.3456,
+        "disease_macro_f1_present_classes": 0.237,
+        "joint_species_disease_accuracy": 0.2018
+      }
+    },
+    "plantvillage": {
+      "species": {
+        "count": 5433,
+        "species_accuracy": 0.9993,
+        "species_macro_f1_present_classes": 0.9991
+      },
+      "disease": {
+        "count": 5433,
+        "disease_accuracy": 0.9891,
+        "disease_macro_f1_present_classes": 0.9848,
+        "joint_species_disease_accuracy": 0.989
+      }
+    },
+    "user_30_species": {
+      "species": {
+        "count": 2221,
+        "species_accuracy": 0.0275,
+        "species_macro_f1_present_classes": 0.0086
+      },
+      "disease": {
+        "count": 0
+      }
+    }
+  }
+}

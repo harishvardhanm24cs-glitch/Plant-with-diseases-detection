@@ -1,0 +1,162 @@
+{
+  "folder_count": 30,
+  "total_files": 15715,
+  "extensions": {
+    ".jpg": 15631,
+    ".jpeg": 77,
+    ".png": 4,
+    ".webp": 3
+  },
+  "folders": [
+    {
+      "folder": "almond",
+      "count": 450,
+      "subdirs": []
+    },
+    {
+      "folder": "aloevera",
+      "count": 526,
+      "subdirs": []
+    },
+    {
+      "folder": "banana",
+      "count": 527,
+      "subdirs": []
+    },
+    {
+      "folder": "Cherry",
+      "count": 508,
+      "subdirs": []
+    },
+    {
+      "folder": "chilli",
+      "count": 531,
+      "subdirs": []
+    },
+    {
+      "folder": "coconut",
+      "count": 525,
+      "subdirs": []
+    },
+    {
+      "folder": "Coffee-plant",
+      "count": 511,
+      "subdirs": []
+    },
+    {
+      "folder": "Cucumber",
+      "count": 506,
+      "subdirs": []
+    },
+    {
+      "folder": "delima",
+      "count": 513,
+      "subdirs": []
+    },
+    {
+      "folder": "jagung",
+      "count": 558,
+      "subdirs": []
+    },
+    {
+      "folder": "jambu_batu",
+      "count": 499,
+      "subdirs": []
+    },
+    {
+      "folder": "jeruk_bali",
+      "count": 555,
+      "subdirs": []
+    },
+    {
+      "folder": "kakao",
+      "count": 501,
+      "subdirs": []
+    },
+    {
+      "folder": "kamboja",
+      "count": 597,
+      "subdirs": []
+    },
+    {
+      "folder": "kelor",
+      "count": 507,
+      "subdirs": []
+    },
+    {
+      "folder": "mango",
+      "count": 527,
+      "subdirs": []
+    },
+    {
+      "folder": "okra",
+      "count": 524,
+      "subdirs": []
+    },
+    {
+      "folder": "papaya",
+      "count": 573,
+      "subdirs": []
+    },
+    {
+      "folder": "pineapple",
+      "count": 501,
+      "subdirs": []
+    },
+    {
+      "folder": "putri-malu",
+      "count": 506,
+      "subdirs": []
+    },
+    {
+      "folder": "sawi",
+      "count": 592,
+      "subdirs": []
+    },
+    {
+      "folder": "singkong",
+      "count": 512,
+      "subdirs": []
+    },
+    {
+      "folder": "sorgum",
+      "count": 598,
+      "subdirs": []
+    },
+    {
+      "folder": "soyabean",
+      "count": 517,
+      "subdirs": []
+    },
+    {
+      "folder": "sugarcane",
+      "count": 503,
+      "subdirs": []
+    },
+    {
+      "folder": "sunflower",
+      "count": 507,
+      "subdirs": []
+    },
+    {
+      "folder": "tobacco",
+      "count": 494,
+      "subdirs": []
+    },
+    {
+      "folder": "tomato",
+      "count": 510,
+      "subdirs": []
+    },
+    {
+      "folder": "wheat",
+      "count": 515,
+      "subdirs": []
+    },
+    {
+      "folder": "zaitun",
+      "count": 522,
+      "subdirs": []
+    }
+  ]
+}

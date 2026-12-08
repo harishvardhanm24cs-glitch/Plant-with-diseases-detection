@@ -1,0 +1,26 @@
+{
+  "models/v2_efficientnet_stage1_best.keras": {
+    "bytes": 25170659,
+    "sha256": "98fc9b6366c7de3320714f2bb77b54bde07e1e08baa0cf6e4b2b6e39891f526d"
+  },
+  "models/v2_efficientnet_finetuned_best.keras": {
+    "bytes": 50227062,
+    "sha256": "432667ff8a22a5d643f0e8331b2202e727fba7cefa38e2191a30eed6d788785b"
+  },
+  "models/planthealth_v2_best.keras": {
+    "bytes": 50227062,
+    "sha256": "432667ff8a22a5d643f0e8331b2202e727fba7cefa38e2191a30eed6d788785b"
+  },
+  "splits/train.csv": {
+    "bytes": 15236915,
+    "sha256": "0be58d00ae346e71c621562e8e530ebdc9248bc30321f6fcb830895015739537"
+  },
+  "splits/val.csv": {
+    "bytes": 3032919,
+    "sha256": "bd3d7064036f76c117bc1fc7236558d59861de40bc67eee7148cf63f65bb3204"
+  },
+  "splits/test.csv": {
+    "bytes": 3040648,
+    "sha256": "4fabd0b399b0e92a6f4054352136721fd29a4fc742f6bc6a22c940f4a9950f5e"
+  }
+}

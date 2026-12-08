@@ -1,0 +1,8 @@
+{
+  "epochs_ran": 13,
+  "training_minutes": 274.73,
+  "best_val_accuracy": 0.9556,
+  "best_val_loss": 0.1352,
+  "target_70pct_met_on_val": true,
+  "checkpoint_path": "D:\\intern project\\plant-disease\\models\\custom_cnn_best.keras"
+}

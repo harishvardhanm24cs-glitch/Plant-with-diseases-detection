@@ -1,0 +1,34 @@
+{
+  "model_path": "plant-disease-v2/models/planthealth_v2_best.keras",
+  "model_sha256": "432667ff8a22a5d643f0e8331b2202e727fba7cefa38e2191a30eed6d788785b",
+  "preprocessing_mode": "efficientnet",
+  "image_size": [
+    224,
+    224
+  ],
+  "species_classes_sha256": "996051b6bd4e895bd9252df0d5b2ec09217fa083210cf98a2bbeb21a962d259c",
+  "disease_classes_sha256": "b62c2bd83c2d38ac9453829187b4e86137cdf978d1412430733d32b59a8402fa",
+  "compatibility_sha256": "f0c1cc0a00ae93faa17280a0fdf2dcd81e52469b903cd6f353d4c3fa442694ea",
+  "calibration": {
+    "temperature_species": 1.3056,
+    "temperature_disease": 1.3498,
+    "species_conf_threshold": 0.7,
+    "species_margin_threshold": 0.15,
+    "disease_conf_threshold": 0.5,
+    "ood_method": "calibrated_confidence_plus_margin",
+    "calibrated_on": [
+      "splits/val.csv",
+      "splits/ood_calibration.csv"
+    ]
+  },
+  "promotion_gates": {
+    "protected_v1_test_species_acc_min": 0.96,
+    "protected_v1_test_joint_acc_min": 0.95,
+    "v2_test_species_acc_min": 0.88,
+    "v2_test_species_macro_f1_min": 0.78,
+    "v2_test_user30_species_acc_min": 0.72,
+    "protected_plantdoc_test_species_acc_min": 0.7,
+    "v2_test_disease_acc_masked_min": 0.92,
+    "v2_test_disease_macro_f1_masked_min": 0.86
+  }
+}

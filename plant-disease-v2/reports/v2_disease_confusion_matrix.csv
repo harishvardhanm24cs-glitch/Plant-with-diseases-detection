@@ -1,0 +1,22 @@
+,healthy,Apple scab,Bacterial spot,Black rot,Cedar apple rust,Cercospora leaf spot / Gray leaf spot,Common rust,Early blight,Esca (Black Measles),Huanglongbing (Citrus greening),Late blight,Leaf Mold,Leaf blight (Isariopsis Leaf Spot),Leaf scorch,Northern Leaf Blight,Powdery mildew,Septoria leaf spot,Spider mites (Two-spotted spider mite),Target Spot,Tomato Yellow Leaf Curl Virus,Tomato mosaic virus
+healthy,1614,0,2,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,3,0,0
+Apple scab,6,65,1,0,3,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+Bacterial spot,9,0,534,1,0,0,0,2,0,0,2,2,0,0,0,0,11,0,5,1,0
+Black rot,5,0,1,182,0,0,0,1,5,0,0,0,0,0,0,0,0,0,0,0,0
+Cedar apple rust,2,2,1,0,34,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cercospora leaf spot / Gray leaf spot,0,0,0,0,0,36,1,0,0,0,0,0,0,0,21,0,0,0,0,0,0
+Common rust,0,0,0,0,0,1,133,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Early blight,4,0,5,0,0,0,0,169,0,0,23,1,0,0,0,1,9,1,13,0,0
+Esca (Black Measles),0,0,0,0,0,0,0,0,138,0,0,0,0,0,0,0,0,0,0,0,0
+Huanglongbing (Citrus greening),0,0,0,0,0,0,0,0,0,550,0,0,0,0,0,0,0,0,0,0,0
+Late blight,6,0,3,0,0,0,0,5,0,0,300,0,0,0,0,0,0,2,0,0,0
+Leaf Mold,2,1,0,0,0,0,0,1,0,0,2,92,0,0,0,0,0,7,3,1,0
+Leaf blight (Isariopsis Leaf Spot),0,0,1,0,0,0,0,0,0,0,0,0,103,0,0,0,0,0,0,0,0
+Leaf scorch,1,0,0,0,0,0,0,0,0,0,0,0,0,109,1,0,0,0,0,0,0
+Northern Leaf Blight,0,0,0,0,0,4,3,0,0,0,0,0,0,0,119,0,0,0,0,0,0
+Powdery mildew,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,300,0,0,0,0,0
+Septoria leaf spot,2,0,5,0,0,0,0,7,0,0,4,1,0,0,0,0,169,4,4,0,0
+Spider mites (Two-spotted spider mite),0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,151,18,0,0
+Target Spot,8,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,4,3,118,0,0
+Tomato Yellow Leaf Curl Virus,0,0,4,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,537,0
+Tomato mosaic virus,2,0,0,0,0,0,0,0,0,0,1,2,0,0,0,0,1,6,0,2,29

@@ -1,0 +1,5 @@
+partition,n_total,v1_supported_n,v1_species_acc_all,v1_species_acc_supported,v2_species_acc_all,v2_species_macro_f1,v1_disease_acc,v2_disease_acc,v1_joint_acc,v2_joint_acc
+test,7982,6055,0.707,0.932,0.9194,0.8316,0.9515,0.9467,0.9441,0.9354
+protected_v1_test,8145,8145,0.9975,0.9975,0.9937,0.9924,0.9843,0.9699,0.9833,0.9649
+protected_plantdoc_test,236,236,0.5127,0.5127,0.7373,0.7024,0.4407,0.6949,0.2669,0.5042
+protected_regression_eval,150,20,0.0267,0.2,0.7467,0.7481,,,,

@@ -1,0 +1,11 @@
+{
+  "training_minutes": 491.44,
+  "stage1_val_accuracy": 0.9686,
+  "stage1_val_loss": 0.0902,
+  "stage2_val_accuracy": 0.9837,
+  "stage2_val_loss": 0.0452,
+  "selected_stage": "stage2_finetuned",
+  "best_val_accuracy": 0.9837,
+  "target_90pct_met_on_val": true,
+  "best_checkpoint": "D:\\intern project\\plant-disease\\models\\resnet50_best.keras"
+}

@@ -1,0 +1,12 @@
+{
+  "temperature_species": 1.3056,
+  "temperature_disease": 1.3498,
+  "species_conf_threshold": 0.7,
+  "species_margin_threshold": 0.15,
+  "disease_conf_threshold": 0.5,
+  "ood_method": "calibrated_confidence_plus_margin",
+  "calibrated_on": [
+    "splits/val.csv",
+    "splits/ood_calibration.csv"
+  ]
+}

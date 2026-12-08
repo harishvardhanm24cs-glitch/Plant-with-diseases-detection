@@ -1,0 +1,30 @@
+{
+  "plant-disease/models/custom_cnn_best.keras": {
+    "bytes": 43431003,
+    "sha256": "a0b63a6f89a93ead6b8abf03436f94e98c05533896f03ed2fe09801c6792a046"
+  },
+  "plant-disease/models/plantdiseasemodel.h5": {
+    "bytes": 96934880,
+    "sha256": "fd2bc6b79d7db4f7f6266537d329715b5fedefd42d1967f1453bbca5e4d79e72"
+  },
+  "plant-disease/models/resnet50_best.keras": {
+    "bytes": 172872829,
+    "sha256": "aa853eded033077a62509975bc3f15f08ed65ccdda1acce3d970096c2c0a3e6d"
+  },
+  "plant-disease/models/resnet50_finetuned_best.keras": {
+    "bytes": 172872829,
+    "sha256": "aa853eded033077a62509975bc3f15f08ed65ccdda1acce3d970096c2c0a3e6d"
+  },
+  "plant-disease/models/resnet50_stage1_best.keras": {
+    "bytes": 101518339,
+    "sha256": "710b238cb7693d8ee30dd2b291a46928aedeb5dfb536b939359fbd4b22d2095c"
+  },
+  "submission/ConnectTel_Customer_Churn.zip": {
+    "bytes": 2229734,
+    "sha256": "2e522d68b51cba19835446e70e63810c44636dfbb8a0569059eb33165117f388"
+  },
+  "submission/PlantHealth_AI.zip": {
+    "bytes": 109392932,
+    "sha256": "e517faf7404451fc5cc6a3e0f1aba63a6b35dccf8e2304a8fdd5596b25c07c00"
+  }
+}

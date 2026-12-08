@@ -1,0 +1,49 @@
+{
+  "selected_stage": "stage2_finetuned",
+  "metrics": {
+    "species_acc": 0.9214,
+    "species_macro_f1": 0.8396,
+    "species_macro_precision": 0.8532,
+    "species_macro_recall": 0.8317,
+    "disease_acc": 0.9517,
+    "disease_macro_f1": 0.9137,
+    "disease_macro_precision": 0.9331,
+    "disease_macro_recall": 0.9018,
+    "joint_acc": 0.9403,
+    "compat_disease_acc": 0.9525,
+    "by_source": {
+      "plantdoc": {
+        "count": 327,
+        "accuracy": 0.7798,
+        "macro_precision": 0.8056,
+        "macro_recall": 0.7528,
+        "macro_f1": 0.7618
+      },
+      "plantvillage": {
+        "count": 5433,
+        "accuracy": 0.9936,
+        "macro_precision": 0.9922,
+        "macro_recall": 0.9917,
+        "macro_f1": 0.9919
+      },
+      "user_30_species": {
+        "count": 2221,
+        "accuracy": 0.7659,
+        "macro_precision": 0.7879,
+        "macro_recall": 0.7636,
+        "macro_f1": 0.7713
+      }
+    },
+    "selection_score": 0.827
+  },
+  "uncertainty_val_summary": {
+    "mean_conf_correct": 0.9677,
+    "mean_conf_incorrect": 0.5815,
+    "mean_margin_correct": 0.9485,
+    "mean_margin_incorrect": 0.3878,
+    "mean_entropy_correct": 0.1058,
+    "mean_entropy_incorrect": 1.2409,
+    "accepted_at_0_50_conf_0_10_margin": 0.9495,
+    "accepted_acc_at_0_50_conf_0_10_margin": 0.9535
+  }
+}

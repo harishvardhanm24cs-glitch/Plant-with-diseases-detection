@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "train_rows": 5634,
+  "test_rows": 1409,
+  "train_churn_rate": 0.2653532126375577,
+  "test_churn_rate": 0.2654364797728886,
+  "overlap_count": 0
+}

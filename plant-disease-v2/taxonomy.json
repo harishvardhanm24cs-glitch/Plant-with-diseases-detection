@@ -1,0 +1,162 @@
+{
+  "Almond": {
+    "botanical_taxon": "Prunus dulcis",
+    "category": "Nut crop"
+  },
+  "Aloe Vera": {
+    "botanical_taxon": "Aloe vera",
+    "category": "Medicinal succulent"
+  },
+  "Apple": {
+    "botanical_taxon": "Malus domestica",
+    "category": "Fruit tree"
+  },
+  "Banana": {
+    "botanical_taxon": "Musa spp.",
+    "category": "Tropical fruit crop"
+  },
+  "Bell Pepper": {
+    "botanical_taxon": "Capsicum annuum (sweet cultivar group)",
+    "category": "Vegetable crop (distinct from hot chilli)"
+  },
+  "Blueberry": {
+    "botanical_taxon": "Vaccinium spp.",
+    "category": "Berry crop"
+  },
+  "Cassava": {
+    "botanical_taxon": "Manihot esculenta",
+    "category": "Tuber crop"
+  },
+  "Cherry": {
+    "botanical_taxon": "Prunus avium / Prunus cerasus",
+    "category": "Stone fruit crop"
+  },
+  "Chilli": {
+    "botanical_taxon": "Capsicum annuum / Capsicum frutescens (pungent group)",
+    "category": "Spice/vegetable crop (distinct from bell pepper)"
+  },
+  "Cocoa": {
+    "botanical_taxon": "Theobroma cacao",
+    "category": "Beverage/industrial crop"
+  },
+  "Coconut": {
+    "botanical_taxon": "Cocos nucifera",
+    "category": "Palm crop"
+  },
+  "Coffee": {
+    "botanical_taxon": "Coffea spp.",
+    "category": "Beverage crop"
+  },
+  "Cucumber": {
+    "botanical_taxon": "Cucumis sativus",
+    "category": "Cucurbit vegetable crop"
+  },
+  "Frangipani": {
+    "botanical_taxon": "Plumeria spp.",
+    "category": "Ornamental/medicinal tree"
+  },
+  "Grape": {
+    "botanical_taxon": "Vitis vinifera",
+    "category": "Vine fruit crop"
+  },
+  "Guava": {
+    "botanical_taxon": "Psidium guajava",
+    "category": "Tropical fruit tree"
+  },
+  "Maize": {
+    "botanical_taxon": "Zea mays",
+    "category": "Cereal crop"
+  },
+  "Mango": {
+    "botanical_taxon": "Mangifera indica",
+    "category": "Tropical fruit tree"
+  },
+  "Moringa": {
+    "botanical_taxon": "Moringa oleifera",
+    "category": "Medicinal/leafy tree"
+  },
+  "Mustard Greens": {
+    "botanical_taxon": "Brassica juncea",
+    "category": "Leafy brassica crop"
+  },
+  "Okra": {
+    "botanical_taxon": "Abelmoschus esculentus",
+    "category": "Vegetable crop"
+  },
+  "Olive": {
+    "botanical_taxon": "Olea europaea",
+    "category": "Oil/fruit tree"
+  },
+  "Orange": {
+    "botanical_taxon": "Citrus sinensis",
+    "category": "Citrus fruit tree"
+  },
+  "Papaya": {
+    "botanical_taxon": "Carica papaya",
+    "category": "Tropical fruit crop"
+  },
+  "Peach": {
+    "botanical_taxon": "Prunus persica",
+    "category": "Stone fruit tree"
+  },
+  "Pineapple": {
+    "botanical_taxon": "Ananas comosus",
+    "category": "Tropical fruit crop"
+  },
+  "Pomegranate": {
+    "botanical_taxon": "Punica granatum",
+    "category": "Fruit shrub/tree"
+  },
+  "Pomelo": {
+    "botanical_taxon": "Citrus maxima",
+    "category": "Citrus fruit tree (distinct from sweet orange)"
+  },
+  "Potato": {
+    "botanical_taxon": "Solanum tuberosum",
+    "category": "Tuber crop"
+  },
+  "Raspberry": {
+    "botanical_taxon": "Rubus idaeus",
+    "category": "Berry crop"
+  },
+  "Sensitive Plant": {
+    "botanical_taxon": "Mimosa pudica",
+    "category": "Medicinal/wild legume"
+  },
+  "Sorghum": {
+    "botanical_taxon": "Sorghum bicolor",
+    "category": "Cereal crop"
+  },
+  "Soybean": {
+    "botanical_taxon": "Glycine max",
+    "category": "Legume crop"
+  },
+  "Squash": {
+    "botanical_taxon": "Cucurbita spp.",
+    "category": "Cucurbit crop"
+  },
+  "Strawberry": {
+    "botanical_taxon": "Fragaria x ananassa",
+    "category": "Berry crop"
+  },
+  "Sugarcane": {
+    "botanical_taxon": "Saccharum officinarum",
+    "category": "Industrial grass crop"
+  },
+  "Sunflower": {
+    "botanical_taxon": "Helianthus annuus",
+    "category": "Oilseed crop"
+  },
+  "Tobacco": {
+    "botanical_taxon": "Nicotiana tabacum",
+    "category": "Industrial crop"
+  },
+  "Tomato": {
+    "botanical_taxon": "Solanum lycopersicum",
+    "category": "Vegetable crop"
+  },
+  "Wheat": {
+    "botanical_taxon": "Triticum aestivum",
+    "category": "Cereal crop"
+  }
+}

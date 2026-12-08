@@ -1,0 +1,146 @@
+{
+  "config": {
+    "experiment_name": "planthealth_v2_multitask_efficientnet_b0",
+    "seed": 42,
+    "image_size": [
+      224,
+      224
+    ],
+    "batch_size": 32,
+    "backbone": "EfficientNetB0",
+    "weights": "imagenet",
+    "preprocessing_mode": "efficientnet",
+    "num_species": 40,
+    "num_diseases": 21,
+    "dropout_rate": 0.3,
+    "loss_weights": {
+      "species": 1.0,
+      "disease": 1.0
+    },
+    "sampling": {
+      "strategy": "source_balanced",
+      "plantvillage_cap": 10000,
+      "user_30_species_multiplier": 1,
+      "plantdoc_multiplier": 4
+    },
+    "stage1": {
+      "max_epochs": 8,
+      "learning_rate": 0.001,
+      "early_stopping_patience": 3,
+      "lr_reduce_patience": 2,
+      "lr_reduce_factor": 0.5,
+      "min_lr": 1e-05
+    },
+    "stage2": {
+      "max_epochs": 15,
+      "unfreeze_from_layer": "block6a_expand_conv",
+      "keep_backbone_bn_frozen": true,
+      "learning_rate": 1e-05,
+      "early_stopping_patience": 4,
+      "lr_reduce_patience": 2,
+      "lr_reduce_factor": 0.5,
+      "min_lr": 1e-07
+    },
+    "selection_objective": {
+      "weights": {
+        "species_macro_f1": 0.4,
+        "user30_species_acc": 0.25,
+        "plantdoc_species_acc": 0.15,
+        "disease_macro_f1": 0.2
+      }
+    }
+  },
+  "gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "sampling_distribution": {
+    "total_samples_per_epoch": 27645,
+    "by_source": {
+      "user_30_species": 11117,
+      "plantvillage": 10000,
+      "plantdoc": 6528
+    },
+    "disease_supervised_samples": 16528,
+    "species_only_samples": 11117
+  },
+  "stage1_duration_sec": 0.0,
+  "stage1_metrics": {
+    "species_acc": 0.8919,
+    "species_macro_f1": 0.7891,
+    "species_macro_precision": 0.8099,
+    "species_macro_recall": 0.7788,
+    "disease_acc": 0.9182,
+    "disease_macro_f1": 0.8661,
+    "disease_macro_precision": 0.8879,
+    "disease_macro_recall": 0.8507,
+    "joint_acc": 0.8976,
+    "compat_disease_acc": 0.9198,
+    "by_source": {
+      "plantdoc": {
+        "count": 327,
+        "accuracy": 0.7156,
+        "macro_precision": 0.7108,
+        "macro_recall": 0.6636,
+        "macro_f1": 0.6714
+      },
+      "plantvillage": {
+        "count": 5433,
+        "accuracy": 0.9821,
+        "macro_precision": 0.9766,
+        "macro_recall": 0.9813,
+        "macro_f1": 0.9788
+      },
+      "user_30_species": {
+        "count": 2221,
+        "accuracy": 0.697,
+        "macro_precision": 0.7282,
+        "macro_recall": 0.694,
+        "macro_f1": 0.7024
+      }
+    },
+    "selection_score": 0.7705
+  },
+  "stage2_unfreeze": {
+    "unfrozen_backbone_layers": 60,
+    "frozen_backbone_bn_layers": 49
+  },
+  "stage2_duration_sec": 0.0,
+  "stage2_metrics": {
+    "species_acc": 0.9214,
+    "species_macro_f1": 0.8396,
+    "species_macro_precision": 0.8532,
+    "species_macro_recall": 0.8317,
+    "disease_acc": 0.9517,
+    "disease_macro_f1": 0.9137,
+    "disease_macro_precision": 0.9331,
+    "disease_macro_recall": 0.9018,
+    "joint_acc": 0.9403,
+    "compat_disease_acc": 0.9525,
+    "by_source": {
+      "plantdoc": {
+        "count": 327,
+        "accuracy": 0.7798,
+        "macro_precision": 0.8056,
+        "macro_recall": 0.7528,
+        "macro_f1": 0.7618
+      },
+      "plantvillage": {
+        "count": 5433,
+        "accuracy": 0.9936,
+        "macro_precision": 0.9922,
+        "macro_recall": 0.9917,
+        "macro_f1": 0.9919
+      },
+      "user_30_species": {
+        "count": 2221,
+        "accuracy": 0.7659,
+        "macro_precision": 0.7879,
+        "macro_recall": 0.7636,
+        "macro_f1": 0.7713
+      }
+    },
+    "selection_score": 0.827
+  },
+  "selected_stage": "stage2_finetuned",
+  "selected_checkpoint": "plant-disease-v2/models/planthealth_v2_best.keras"
+}

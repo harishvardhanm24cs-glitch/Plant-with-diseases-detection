@@ -1,0 +1,53 @@
+{
+  "note": "Corrected OOD accounting removing 200 flower_sunflowers (Sunflower is a supported V2 species) without changing frozen thresholds or model weights.",
+  "original_ood_test_total": 920,
+  "excluded_supported_sunflower_count": 200,
+  "corrected_ood_test_total": 720,
+  "frozen_thresholds": {
+    "conf": 0.7,
+    "margin": 0.15
+  },
+  "v2_corrected_overall_far": 0.125,
+  "v2_corrected_overall_rejection_rate": 0.875,
+  "ood_detection_auroc_auprc_corrected": {
+    "max_confidence": {
+      "auroc": 0.9479,
+      "auprc": 0.9951
+    },
+    "margin": {
+      "auroc": 0.9377,
+      "auprc": 0.9942
+    },
+    "neg_entropy": {
+      "auroc": 0.9557,
+      "auprc": 0.9959
+    },
+    "energy_score": {
+      "auroc": 0.9728,
+      "auprc": 0.9975
+    }
+  },
+  "by_ood_type_corrected": {
+    "agricultural_seed": {
+      "count": 20,
+      "v2_false_acceptance_rate": 0.3,
+      "v2_rejection_rate": 0.7
+    },
+    "non_plant_object": {
+      "count": 500,
+      "v2_false_acceptance_rate": 0.046,
+      "v2_rejection_rate": 0.954
+    },
+    "unknown_plant_species": {
+      "count": 200,
+      "v2_false_acceptance_rate": 0.305,
+      "v2_rejection_rate": 0.695
+    }
+  },
+  "excluded_flower_sunflowers_check": {
+    "count": 200,
+    "predicted_as_sunflower_rate": 0.895,
+    "accepted_rate_at_frozen_thresholds": 0.88,
+    "accepted_sunflower_accuracy": 0.9773
+  }
+}

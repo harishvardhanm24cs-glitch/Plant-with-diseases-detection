@@ -1,0 +1,19 @@
+{
+  "dup_excluded": 0,
+  "ood_calibration": {
+    "total": 911,
+    "by_type": {
+      "unknown_plant_species": 450,
+      "non_plant_object": 450,
+      "agricultural_seed": 11
+    }
+  },
+  "ood_test": {
+    "total": 920,
+    "by_type": {
+      "non_plant_object": 500,
+      "unknown_plant_species": 400,
+      "agricultural_seed": 20
+    }
+  }
+}

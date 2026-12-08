@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "selection_metric": "5-fold CV ROC-AUC",
+  "selected_model": "XGBoost",
+  "selected_threshold": 0.3190000057220459,
+  "best_params": {
+    "classifier__colsample_bytree": 0.8,
+    "classifier__learning_rate": 0.03,
+    "classifier__max_depth": 3,
+    "classifier__n_estimators": 150,
+    "classifier__scale_pos_weight": 1.0,
+    "classifier__subsample": 0.8
+  },
+  "oof_roc_auc": 0.8486,
+  "oof_metrics_at_0_50": {
+    "precision": 0.6711,
+    "recall": 0.5064,
+    "f1": 0.5772,
+    "accuracy": 0.8032
+  },
+  "oof_metrics_at_selected_threshold": {
+    "precision": 0.5546,
+    "recall": 0.7438,
+    "f1": 0.6354,
+    "accuracy": 0.7735
+  },
+  "model_artifact": "models/selected_churn_model.joblib"
+}

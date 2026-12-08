@@ -1,0 +1,4 @@
+model,cv_roc_auc_mean,cv_roc_auc_std,n_candidates,grid_time_sec,best_params
+XGBoost,0.8494,0.0117,16,2.29,"{""classifier__colsample_bytree"": 0.8, ""classifier__learning_rate"": 0.03, ""classifier__max_depth"": 3, ""classifier__n_estimators"": 150, ""classifier__scale_pos_weight"": 1.0, ""classifier__subsample"": 0.8}"
+RandomForest,0.8476,0.0105,12,5.88,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 6, ""classifier__min_samples_leaf"": 5, ""classifier__n_estimators"": 400}"
+LogisticRegression,0.846,0.0112,8,1.82,"{""classifier__C"": 0.1, ""classifier__class_weight"": null}"

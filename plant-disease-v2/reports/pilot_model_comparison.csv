@@ -1,0 +1,5 @@
+model,sampling,params,train_sec,species_acc,species_macro_f1,disease_acc,disease_macro_f1,joint_acc,pv_species_acc,user30_species_acc,user30_species_f1,plantdoc_species_acc,plantdoc_species_f1
+arch_a_combined_resnet50,disease_labelled_only,24131238,0.0,0.7177,0.2721,0.9578,0.9269,0.9477,0.9948,0.0437,0.0131,0.6911,0.6113
+arch_b_multitask_resnet50_natural,natural,24660669,0.0,0.8505,0.7046,0.8849,0.8237,0.8533,0.9807,0.6092,0.5973,0.3272,0.3022
+arch_b_multitask_resnet50_balanced,source_balanced,24660669,0.0,0.8622,0.7275,0.8906,0.8259,0.8601,0.9717,0.6213,0.6219,0.6789,0.6582
+arch_c_multitask_efficientnet_b0,source_balanced,4726240,192.8,0.8717,0.7549,0.897,0.844,0.8637,0.9693,0.6574,0.6634,0.7064,0.6608

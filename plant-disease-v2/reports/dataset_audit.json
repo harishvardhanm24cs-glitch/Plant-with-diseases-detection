@@ -1,0 +1,45 @@
+{
+  "raw_total_inspected": 72593,
+  "valid_images": 72592,
+  "quarantined_count": 1,
+  "quarantined_records": [
+    {
+      "image_path": "plant-disease-v2/data/plantdoc/PlantDoc_Examples.png",
+      "source_dataset": "plantdoc",
+      "original_label": "UNKNOWN",
+      "reason": "unlabelled_root_collage_image"
+    }
+  ],
+  "webp_converted_count": 3,
+  "webp_conversions": [
+    {
+      "from": "tobacco/Salinan Salinan 097408000_1471934522-daun-tembakau.webp",
+      "to": "plant-disease-v2/data/converted_webp/user_30_species__tobacco__Salinan Salinan 097408000_1471934522-daun-tembakau.jpg"
+    },
+    {
+      "from": "tobacco/Salinan Salinan 649e683ae357a-tanaman-tembakau-milik-petani-yang-tumbuh-tidak-maksimal_malang.webp",
+      "to": "plant-disease-v2/data/converted_webp/user_30_species__tobacco__Salinan Salinan 649e683ae357a-tanaman-tembakau-milik-petani-yang-tumbuh-tidak-maksimal_malang.jpg"
+    },
+    {
+      "from": "tobacco/Salinan Salinan large-tembakau2-1068x703-1-1328a5c15b5ee72a22857af12153cc26.webp",
+      "to": "plant-disease-v2/data/converted_webp/user_30_species__tobacco__Salinan Salinan large-tembakau2-1068x703-1-1328a5c15b5ee72a22857af12153cc26.jpg"
+    }
+  ],
+  "by_source_dataset": {
+    "plantvillage": 54305,
+    "user_30_species": 15715,
+    "plantdoc": 2572
+  },
+  "exact_sha256_duplicate_excess": 72,
+  "exact_dhash_duplicate_excess": 211,
+  "multi_image_duplicate_groups": 202,
+  "cross_dataset_duplicate_groups": 2,
+  "conflicting_species_duplicate_groups": 12,
+  "conflicting_disease_duplicate_groups": 21,
+  "dimension_summary": {
+    "min_width": 47,
+    "max_width": 6000,
+    "min_height": 69,
+    "max_height": 6000
+  }
+}

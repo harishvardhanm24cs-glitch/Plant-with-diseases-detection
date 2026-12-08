@@ -1,0 +1,94 @@
+{
+  "Almond": [],
+  "Aloe Vera": [],
+  "Apple": [
+    "Apple scab",
+    "Black rot",
+    "Cedar apple rust",
+    "healthy"
+  ],
+  "Banana": [],
+  "Bell Pepper": [
+    "Bacterial spot",
+    "healthy"
+  ],
+  "Blueberry": [
+    "healthy"
+  ],
+  "Cassava": [],
+  "Cherry": [
+    "Powdery mildew",
+    "healthy"
+  ],
+  "Chilli": [],
+  "Cocoa": [],
+  "Coconut": [],
+  "Coffee": [],
+  "Cucumber": [],
+  "Frangipani": [],
+  "Grape": [
+    "Black rot",
+    "Esca (Black Measles)",
+    "Leaf blight (Isariopsis Leaf Spot)",
+    "healthy"
+  ],
+  "Guava": [],
+  "Maize": [
+    "Cercospora leaf spot / Gray leaf spot",
+    "Common rust",
+    "Northern Leaf Blight",
+    "healthy"
+  ],
+  "Mango": [],
+  "Moringa": [],
+  "Mustard Greens": [],
+  "Okra": [],
+  "Olive": [],
+  "Orange": [
+    "Huanglongbing (Citrus greening)"
+  ],
+  "Papaya": [],
+  "Peach": [
+    "Bacterial spot",
+    "healthy"
+  ],
+  "Pineapple": [],
+  "Pomegranate": [],
+  "Pomelo": [],
+  "Potato": [
+    "Early blight",
+    "Late blight",
+    "healthy"
+  ],
+  "Raspberry": [
+    "healthy"
+  ],
+  "Sensitive Plant": [],
+  "Sorghum": [],
+  "Soybean": [
+    "healthy"
+  ],
+  "Squash": [
+    "Powdery mildew"
+  ],
+  "Strawberry": [
+    "Leaf scorch",
+    "healthy"
+  ],
+  "Sugarcane": [],
+  "Sunflower": [],
+  "Tobacco": [],
+  "Tomato": [
+    "Bacterial spot",
+    "Early blight",
+    "Late blight",
+    "Leaf Mold",
+    "Septoria leaf spot",
+    "Spider mites (Two-spotted spider mite)",
+    "Target Spot",
+    "Tomato Yellow Leaf Curl Virus",
+    "Tomato mosaic virus",
+    "healthy"
+  ],
+  "Wheat": []
+}

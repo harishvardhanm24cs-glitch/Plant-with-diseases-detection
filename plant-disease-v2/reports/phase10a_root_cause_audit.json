@@ -1,0 +1,359 @@
+{
+  "v1_model_output_shape": [
+    null,
+    38
+  ],
+  "v1_num_classes": 38,
+  "v1_preprocessing_mode": "resnet50",
+  "v1_inferred_mode": "resnet50",
+  "v1_resnet50_preprocess_max_diff": 0.0,
+  "v1_plantvillage_species": [
+    "Apple",
+    "Blueberry",
+    "Cherry (including sour)",
+    "Corn (maize)",
+    "Grape",
+    "Orange",
+    "Peach",
+    "Pepper, bell",
+    "Potato",
+    "Raspberry",
+    "Soybean",
+    "Squash",
+    "Strawberry",
+    "Tomato"
+  ],
+  "v1_plantvillage_species_count": 14,
+  "new_folders_total": 30,
+  "new_folders_in_plantvillage": [
+    "Cherry",
+    "jagung",
+    "soyabean",
+    "tomato"
+  ],
+  "new_folders_unsupported_in_v1": 26,
+  "sample_eval": {
+    "total_sampled": 150,
+    "unreadable_samples": [],
+    "supported_species_samples": 20,
+    "supported_species_correct": 3,
+    "supported_species_accuracy": 0.15,
+    "unsupported_species_samples": 130,
+    "unsupported_forced_conf_ge_0_70": 97,
+    "unsupported_forced_conf_ge_0_90": 68,
+    "top_forced_pv_species": [
+      [
+        "Strawberry",
+        45
+      ],
+      [
+        "Tomato",
+        37
+      ],
+      [
+        "Corn (maize)",
+        16
+      ],
+      [
+        "Cherry (including sour)",
+        14
+      ],
+      [
+        "Grape",
+        5
+      ],
+      [
+        "Peach",
+        4
+      ],
+      [
+        "Orange",
+        3
+      ],
+      [
+        "Pepper, bell",
+        3
+      ],
+      [
+        "Apple",
+        2
+      ],
+      [
+        "Soybean",
+        1
+      ]
+    ]
+  },
+  "sample_records": [
+    {
+      "folder": "almond",
+      "file": "almond_42.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Tomato___Leaf_Mold",
+      "predicted_species": "Tomato",
+      "predicted_disease": "Leaf Mold",
+      "confidence": 0.9996
+    },
+    {
+      "folder": "almond",
+      "file": "almond-add_179.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Strawberry___Leaf_scorch",
+      "predicted_species": "Strawberry",
+      "predicted_disease": "Leaf scorch",
+      "confidence": 0.9667
+    },
+    {
+      "folder": "almond",
+      "file": "almond-add_12.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Strawberry___Leaf_scorch",
+      "predicted_species": "Strawberry",
+      "predicted_disease": "Leaf scorch",
+      "confidence": 0.9346
+    },
+    {
+      "folder": "almond",
+      "file": "image (17).jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "predicted_species": "Corn (maize)",
+      "predicted_disease": "Cercospora leaf spot Gray leaf spot",
+      "confidence": 0.9985
+    },
+    {
+      "folder": "almond",
+      "file": "almond-add_30.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Cherry_(including_sour)___healthy",
+      "predicted_species": "Cherry (including sour)",
+      "predicted_disease": "healthy",
+      "confidence": 0.7241
+    },
+    {
+      "folder": "aloevera",
+      "file": "aloevera_45.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Strawberry___Leaf_scorch",
+      "predicted_species": "Strawberry",
+      "predicted_disease": "Leaf scorch",
+      "confidence": 0.5649
+    },
+    {
+      "folder": "aloevera",
+      "file": "aloevera_417.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Strawberry___Leaf_scorch",
+      "predicted_species": "Strawberry",
+      "predicted_disease": "Leaf scorch",
+      "confidence": 0.8779
+    },
+    {
+      "folder": "aloevera",
+      "file": "aloevera_307.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Strawberry___Leaf_scorch",
+      "predicted_species": "Strawberry",
+      "predicted_disease": "Leaf scorch",
+      "confidence": 0.996
+    },
+    {
+      "folder": "aloevera",
+      "file": "aloevera_247.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Strawberry___Leaf_scorch",
+      "predicted_species": "Strawberry",
+      "predicted_disease": "Leaf scorch",
+      "confidence": 1.0
+    },
+    {
+      "folder": "aloevera",
+      "file": "aloevera_23.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Strawberry___Leaf_scorch",
+      "predicted_species": "Strawberry",
+      "predicted_disease": "Leaf scorch",
+      "confidence": 0.999
+    },
+    {
+      "folder": "banana",
+      "file": "image (10).jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Corn_(maize)___healthy",
+      "predicted_species": "Corn (maize)",
+      "predicted_disease": "healthy",
+      "confidence": 0.9995
+    },
+    {
+      "folder": "banana",
+      "file": "banana-add_144.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "predicted_species": "Corn (maize)",
+      "predicted_disease": "Cercospora leaf spot Gray leaf spot",
+      "confidence": 0.5397
+    },
+    {
+      "folder": "banana",
+      "file": "banana-add_141.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Tomato___Early_blight",
+      "predicted_species": "Tomato",
+      "predicted_disease": "Early blight",
+      "confidence": 0.7871
+    },
+    {
+      "folder": "banana",
+      "file": "banana-add_232.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Tomato___Late_blight",
+      "predicted_species": "Tomato",
+      "predicted_disease": "Late blight",
+      "confidence": 0.9799
+    },
+    {
+      "folder": "banana",
+      "file": "banana-add_521.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Tomato___healthy",
+      "predicted_species": "Tomato",
+      "predicted_disease": "healthy",
+      "confidence": 0.976
+    },
+    {
+      "folder": "Cherry",
+      "file": "cherry-add_317.jpg",
+      "expected_pv_species": "Cherry (including sour)",
+      "predicted_class": "Pepper,_bell___Bacterial_spot",
+      "predicted_species": "Pepper, bell",
+      "predicted_disease": "Bacterial spot",
+      "confidence": 0.4631
+    },
+    {
+      "folder": "Cherry",
+      "file": "cherry-add_571.jpg",
+      "expected_pv_species": "Cherry (including sour)",
+      "predicted_class": "Strawberry___Leaf_scorch",
+      "predicted_species": "Strawberry",
+      "predicted_disease": "Leaf scorch",
+      "confidence": 0.9956
+    },
+    {
+      "folder": "Cherry",
+      "file": "cherry-add_661.jpg",
+      "expected_pv_species": "Cherry (including sour)",
+      "predicted_class": "Peach___Bacterial_spot",
+      "predicted_species": "Peach",
+      "predicted_disease": "Bacterial spot",
+      "confidence": 0.9167
+    },
+    {
+      "folder": "Cherry",
+      "file": "cherry-add_118.jpg",
+      "expected_pv_species": "Cherry (including sour)",
+      "predicted_class": "Strawberry___Leaf_scorch",
+      "predicted_species": "Strawberry",
+      "predicted_disease": "Leaf scorch",
+      "confidence": 1.0
+    },
+    {
+      "folder": "Cherry",
+      "file": "cherry-add_629.jpg",
+      "expected_pv_species": "Cherry (including sour)",
+      "predicted_class": "Cherry_(including_sour)___Powdery_mildew",
+      "predicted_species": "Cherry (including sour)",
+      "predicted_disease": "Powdery mildew",
+      "confidence": 0.6192
+    },
+    {
+      "folder": "chilli",
+      "file": "chilli-add_394.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Peach___Bacterial_spot",
+      "predicted_species": "Peach",
+      "predicted_disease": "Bacterial spot",
+      "confidence": 0.8901
+    },
+    {
+      "folder": "chilli",
+      "file": "chilli-add_894.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Strawberry___Leaf_scorch",
+      "predicted_species": "Strawberry",
+      "predicted_disease": "Leaf scorch",
+      "confidence": 0.9997
+    },
+    {
+      "folder": "chilli",
+      "file": "chilli-add_43.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Grape___Esca_(Black_Measles)",
+      "predicted_species": "Grape",
+      "predicted_disease": "Esca (Black Measles)",
+      "confidence": 0.8039
+    },
+    {
+      "folder": "chilli",
+      "file": "image20.jpeg",
+      "expected_pv_species": null,
+      "predicted_class": "Strawberry___Leaf_scorch",
+      "predicted_species": "Strawberry",
+      "predicted_disease": "Leaf scorch",
+      "confidence": 1.0
+    },
+    {
+      "folder": "chilli",
+      "file": "chilli-add_688.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Strawberry___Leaf_scorch",
+      "predicted_species": "Strawberry",
+      "predicted_disease": "Leaf scorch",
+      "confidence": 1.0
+    },
+    {
+      "folder": "coconut",
+      "file": "coconut-add_101.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "predicted_species": "Corn (maize)",
+      "predicted_disease": "Cercospora leaf spot Gray leaf spot",
+      "confidence": 0.9975
+    },
+    {
+      "folder": "coconut",
+      "file": "coconut-add_373.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Tomato___Late_blight",
+      "predicted_species": "Tomato",
+      "predicted_disease": "Late blight",
+      "confidence": 0.8373
+    },
+    {
+      "folder": "coconut",
+      "file": "coconut-add_982.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Cherry_(including_sour)___Powdery_mildew",
+      "predicted_species": "Cherry (including sour)",
+      "predicted_disease": "Powdery mildew",
+      "confidence": 0.9994
+    },
+    {
+      "folder": "coconut",
+      "file": "coconut-add_829.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Cherry_(including_sour)___healthy",
+      "predicted_species": "Cherry (including sour)",
+      "predicted_disease": "healthy",
+      "confidence": 0.5055
+    },
+    {
+      "folder": "coconut",
+      "file": "coconut-add_689.jpg",
+      "expected_pv_species": null,
+      "predicted_class": "Strawberry___Leaf_scorch",
+      "predicted_species": "Strawberry",
+      "predicted_disease": "Leaf scorch",
+      "confidence": 1.0
+    }
+  ]
+}

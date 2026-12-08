@@ -1,0 +1,200 @@
+{
+  "temperature_species": 1.3056,
+  "temperature_disease": 1.3498,
+  "species_uncalibrated": {
+    "n": 7981,
+    "accuracy": 0.9214,
+    "ece": 0.01591,
+    "brier_score": 0.11164,
+    "nll": 0.28803,
+    "mean_conf_correct": 0.9677,
+    "mean_conf_incorrect": 0.5815
+  },
+  "species_calibrated": {
+    "n": 7981,
+    "accuracy": 0.9214,
+    "ece": 0.0068,
+    "brier_score": 0.11051,
+    "nll": 0.27547,
+    "mean_conf_correct": 0.9526,
+    "mean_conf_incorrect": 0.4981
+  },
+  "disease_uncalibrated": {
+    "n": 5760,
+    "accuracy": 0.9517,
+    "ece": 0.01561,
+    "brier_score": 0.07077,
+    "nll": 0.15215,
+    "mean_conf_correct": 0.9799,
+    "mean_conf_incorrect": 0.7163
+  },
+  "disease_calibrated": {
+    "n": 5760,
+    "accuracy": 0.9519,
+    "ece": 0.00548,
+    "brier_score": 0.06894,
+    "nll": 0.14294,
+    "mean_conf_correct": 0.9674,
+    "mean_conf_incorrect": 0.6464
+  },
+  "ood_calibration_methods": {
+    "max_confidence": {
+      "auroc": 0.9026,
+      "auprc": 0.987
+    },
+    "margin": {
+      "auroc": 0.8922,
+      "auprc": 0.9859
+    },
+    "neg_entropy": {
+      "auroc": 0.91,
+      "auprc": 0.9879
+    },
+    "energy_score": {
+      "auroc": 0.939,
+      "auprc": 0.9916
+    }
+  },
+  "threshold_sweep": [
+    {
+      "conf_threshold": 0.5,
+      "margin_threshold": 0.1,
+      "id_coverage": 0.93,
+      "id_frr": 0.07,
+      "ood_far": 0.4204,
+      "accepted_species_acc": 0.9624,
+      "accepted_disease_acc": 0.9554
+    },
+    {
+      "conf_threshold": 0.5,
+      "margin_threshold": 0.15,
+      "id_coverage": 0.9277,
+      "id_frr": 0.0723,
+      "ood_far": 0.4204,
+      "accepted_species_acc": 0.9635,
+      "accepted_disease_acc": 0.9557
+    },
+    {
+      "conf_threshold": 0.5,
+      "margin_threshold": 0.2,
+      "id_coverage": 0.9262,
+      "id_frr": 0.0738,
+      "ood_far": 0.4182,
+      "accepted_species_acc": 0.9642,
+      "accepted_disease_acc": 0.9559
+    },
+    {
+      "conf_threshold": 0.6,
+      "margin_threshold": 0.1,
+      "id_coverage": 0.9069,
+      "id_frr": 0.0931,
+      "ood_far": 0.3502,
+      "accepted_species_acc": 0.9725,
+      "accepted_disease_acc": 0.9574
+    },
+    {
+      "conf_threshold": 0.6,
+      "margin_threshold": 0.15,
+      "id_coverage": 0.9069,
+      "id_frr": 0.0931,
+      "ood_far": 0.3502,
+      "accepted_species_acc": 0.9725,
+      "accepted_disease_acc": 0.9574
+    },
+    {
+      "conf_threshold": 0.6,
+      "margin_threshold": 0.2,
+      "id_coverage": 0.9069,
+      "id_frr": 0.0931,
+      "ood_far": 0.3502,
+      "accepted_species_acc": 0.9725,
+      "accepted_disease_acc": 0.9574
+    },
+    {
+      "conf_threshold": 0.7,
+      "margin_threshold": 0.1,
+      "id_coverage": 0.8827,
+      "id_frr": 0.1173,
+      "ood_far": 0.2711,
+      "accepted_species_acc": 0.9815,
+      "accepted_disease_acc": 0.959
+    },
+    {
+      "conf_threshold": 0.7,
+      "margin_threshold": 0.15,
+      "id_coverage": 0.8827,
+      "id_frr": 0.1173,
+      "ood_far": 0.2711,
+      "accepted_species_acc": 0.9815,
+      "accepted_disease_acc": 0.959
+    },
+    {
+      "conf_threshold": 0.7,
+      "margin_threshold": 0.2,
+      "id_coverage": 0.8827,
+      "id_frr": 0.1173,
+      "ood_far": 0.2711,
+      "accepted_species_acc": 0.9815,
+      "accepted_disease_acc": 0.959
+    },
+    {
+      "conf_threshold": 0.75,
+      "margin_threshold": 0.1,
+      "id_coverage": 0.8692,
+      "id_frr": 0.1308,
+      "ood_far": 0.2448,
+      "accepted_species_acc": 0.9852,
+      "accepted_disease_acc": 0.9598
+    },
+    {
+      "conf_threshold": 0.75,
+      "margin_threshold": 0.15,
+      "id_coverage": 0.8692,
+      "id_frr": 0.1308,
+      "ood_far": 0.2448,
+      "accepted_species_acc": 0.9852,
+      "accepted_disease_acc": 0.9598
+    },
+    {
+      "conf_threshold": 0.75,
+      "margin_threshold": 0.2,
+      "id_coverage": 0.8692,
+      "id_frr": 0.1308,
+      "ood_far": 0.2448,
+      "accepted_species_acc": 0.9852,
+      "accepted_disease_acc": 0.9598
+    },
+    {
+      "conf_threshold": 0.8,
+      "margin_threshold": 0.1,
+      "id_coverage": 0.8544,
+      "id_frr": 0.1456,
+      "ood_far": 0.2151,
+      "accepted_species_acc": 0.9877,
+      "accepted_disease_acc": 0.9608
+    },
+    {
+      "conf_threshold": 0.8,
+      "margin_threshold": 0.15,
+      "id_coverage": 0.8544,
+      "id_frr": 0.1456,
+      "ood_far": 0.2151,
+      "accepted_species_acc": 0.9877,
+      "accepted_disease_acc": 0.9608
+    },
+    {
+      "conf_threshold": 0.8,
+      "margin_threshold": 0.2,
+      "id_coverage": 0.8544,
+      "id_frr": 0.1456,
+      "ood_far": 0.2151,
+      "accepted_species_acc": 0.9877,
+      "accepted_disease_acc": 0.9608
+    }
+  ],
+  "selected_thresholds": {
+    "species_conf_threshold": 0.7,
+    "species_margin_threshold": 0.15,
+    "disease_conf_threshold": 0.5
+  }
+}

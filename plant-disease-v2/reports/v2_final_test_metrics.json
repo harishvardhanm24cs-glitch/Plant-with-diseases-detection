@@ -1,0 +1,338 @@
+{
+  "v2": {
+    "test": {
+      "total": 7982,
+      "species_metrics": {
+        "count": 7982,
+        "accuracy": 0.9194,
+        "macro_precision": 0.8464,
+        "macro_recall": 0.8237,
+        "macro_f1": 0.8316
+      },
+      "species_top3_acc": 0.9697,
+      "species_acc_ci95": [
+        0.9136,
+        0.9257
+      ],
+      "disease_metrics_masked": {
+        "count": 5758,
+        "accuracy": 0.9467,
+        "macro_precision": 0.9206,
+        "macro_recall": 0.8906,
+        "macro_f1": 0.9024
+      },
+      "compat_disease_acc_masked": 0.9476,
+      "joint_breakdown_masked": {
+        "denominator": 5758,
+        "both_correct": 0.9354,
+        "species_only_correct": 0.046,
+        "disease_only_correct": 0.0113,
+        "both_incorrect": 0.0073
+      },
+      "abstention_rate": 0.1195,
+      "accepted_coverage": 0.8805,
+      "accepted_species_acc": 0.9811,
+      "end_to_end_species_correct_rate": 0.8638,
+      "by_source": {
+        "plantdoc": {
+          "count": 326,
+          "accuracy": 0.7577,
+          "macro_precision": 0.7786,
+          "macro_recall": 0.7142,
+          "macro_f1": 0.7327
+        },
+        "plantvillage": {
+          "count": 5432,
+          "accuracy": 0.9948,
+          "macro_precision": 0.9936,
+          "macro_recall": 0.9949,
+          "macro_f1": 0.9942
+        },
+        "user_30_species": {
+          "count": 2224,
+          "accuracy": 0.759,
+          "macro_precision": 0.7795,
+          "macro_recall": 0.7563,
+          "macro_f1": 0.7619
+        }
+      },
+      "v1_supported_species_subset": {
+        "count": 6055,
+        "accuracy": 0.9732,
+        "macro_precision": 0.9797,
+        "macro_recall": 0.9655,
+        "macro_f1": 0.9724
+      },
+      "newly_introduced_species_subset": {
+        "count": 1927,
+        "accuracy": 0.7504,
+        "macro_precision": 0.8164,
+        "macro_recall": 0.7474,
+        "macro_f1": 0.775
+      }
+    },
+    "protected_v1_test": {
+      "total": 8145,
+      "species_metrics": {
+        "count": 8145,
+        "accuracy": 0.9937,
+        "macro_precision": 0.9919,
+        "macro_recall": 0.9929,
+        "macro_f1": 0.9924
+      },
+      "species_top3_acc": 0.9994,
+      "species_acc_ci95": [
+        0.9919,
+        0.9953
+      ],
+      "disease_metrics_masked": {
+        "count": 8145,
+        "accuracy": 0.9699,
+        "macro_precision": 0.9594,
+        "macro_recall": 0.9395,
+        "macro_f1": 0.9477
+      },
+      "compat_disease_acc_masked": 0.9699,
+      "joint_breakdown_masked": {
+        "denominator": 8145,
+        "both_correct": 0.9649,
+        "species_only_correct": 0.0289,
+        "disease_only_correct": 0.005,
+        "both_incorrect": 0.0012
+      },
+      "abstention_rate": 0.012,
+      "accepted_coverage": 0.988,
+      "accepted_species_acc": 0.9983,
+      "end_to_end_species_correct_rate": 0.9862,
+      "by_source": {
+        "plantvillage": {
+          "count": 8145,
+          "accuracy": 0.9937,
+          "macro_precision": 0.9919,
+          "macro_recall": 0.9929,
+          "macro_f1": 0.9924
+        }
+      }
+    },
+    "protected_plantdoc_test": {
+      "total": 236,
+      "species_metrics": {
+        "count": 236,
+        "accuracy": 0.7373,
+        "macro_precision": 0.7463,
+        "macro_recall": 0.6874,
+        "macro_f1": 0.7024
+      },
+      "species_top3_acc": 0.9237,
+      "species_acc_ci95": [
+        0.678,
+        0.7924
+      ],
+      "disease_metrics_masked": {
+        "count": 236,
+        "accuracy": 0.6949,
+        "macro_precision": 0.6789,
+        "macro_recall": 0.5349,
+        "macro_f1": 0.5598
+      },
+      "compat_disease_acc_masked": 0.6991,
+      "joint_breakdown_masked": {
+        "denominator": 236,
+        "both_correct": 0.5042,
+        "species_only_correct": 0.2331,
+        "disease_only_correct": 0.1907,
+        "both_incorrect": 0.072
+      },
+      "abstention_rate": 0.2966,
+      "accepted_coverage": 0.7034,
+      "accepted_species_acc": 0.8735,
+      "end_to_end_species_correct_rate": 0.6144,
+      "by_source": {
+        "plantdoc": {
+          "count": 236,
+          "accuracy": 0.7373,
+          "macro_precision": 0.7463,
+          "macro_recall": 0.6874,
+          "macro_f1": 0.7024
+        }
+      }
+    },
+    "protected_regression_eval": {
+      "total": 150,
+      "species_metrics": {
+        "count": 150,
+        "accuracy": 0.7467,
+        "macro_precision": 0.8209,
+        "macro_recall": 0.7467,
+        "macro_f1": 0.7481
+      },
+      "species_top3_acc": 0.9067,
+      "species_acc_ci95": [
+        0.6733,
+        0.8133
+      ],
+      "disease_metrics_masked": null,
+      "compat_disease_acc_masked": 0.0,
+      "joint_breakdown_masked": null,
+      "abstention_rate": 0.3133,
+      "accepted_coverage": 0.6867,
+      "accepted_species_acc": 0.8835,
+      "end_to_end_species_correct_rate": 0.6067,
+      "by_source": {
+        "user_30_species": {
+          "count": 150,
+          "accuracy": 0.7467,
+          "macro_precision": 0.8209,
+          "macro_recall": 0.7467,
+          "macro_f1": 0.7481
+        }
+      }
+    }
+  },
+  "v1": {
+    "test": {
+      "total": 7982,
+      "v1_supported_count": 6055,
+      "v1_unsupported_count": 1927,
+      "species_all": {
+        "count": 7982,
+        "accuracy": 0.707,
+        "macro_precision": 0.2667,
+        "macro_recall": 0.3188,
+        "macro_f1": 0.2832
+      },
+      "species_v1_supported_only": {
+        "count": 6055,
+        "accuracy": 0.932,
+        "macro_precision": 0.9235,
+        "macro_recall": 0.9107,
+        "macro_f1": 0.91
+      },
+      "disease_masked": {
+        "count": 5758,
+        "accuracy": 0.9515,
+        "macro_precision": 0.9302,
+        "macro_recall": 0.9215,
+        "macro_f1": 0.9214
+      },
+      "joint_masked": 0.9441
+    },
+    "protected_v1_test": {
+      "total": 8145,
+      "v1_supported_count": 8145,
+      "v1_unsupported_count": 0,
+      "species_all": {
+        "count": 8145,
+        "accuracy": 0.9975,
+        "macro_precision": 0.9974,
+        "macro_recall": 0.9968,
+        "macro_f1": 0.9971
+      },
+      "species_v1_supported_only": {
+        "count": 8145,
+        "accuracy": 0.9975,
+        "macro_precision": 0.9974,
+        "macro_recall": 0.9968,
+        "macro_f1": 0.9971
+      },
+      "disease_masked": {
+        "count": 8145,
+        "accuracy": 0.9843,
+        "macro_precision": 0.9778,
+        "macro_recall": 0.9749,
+        "macro_f1": 0.9762
+      },
+      "joint_masked": 0.9833
+    },
+    "protected_plantdoc_test": {
+      "total": 236,
+      "v1_supported_count": 236,
+      "v1_unsupported_count": 0,
+      "species_all": {
+        "count": 236,
+        "accuracy": 0.5127,
+        "macro_precision": 0.4949,
+        "macro_recall": 0.4166,
+        "macro_f1": 0.3802
+      },
+      "species_v1_supported_only": {
+        "count": 236,
+        "accuracy": 0.5127,
+        "macro_precision": 0.4949,
+        "macro_recall": 0.4166,
+        "macro_f1": 0.3802
+      },
+      "disease_masked": {
+        "count": 236,
+        "accuracy": 0.4407,
+        "macro_precision": 0.2746,
+        "macro_recall": 0.2533,
+        "macro_f1": 0.2399
+      },
+      "joint_masked": 0.2669
+    },
+    "protected_regression_eval": {
+      "total": 150,
+      "v1_supported_count": 20,
+      "v1_unsupported_count": 130,
+      "species_all": {
+        "count": 150,
+        "accuracy": 0.0267,
+        "macro_precision": 0.0204,
+        "macro_recall": 0.0267,
+        "macro_f1": 0.0158
+      },
+      "species_v1_supported_only": {
+        "count": 20,
+        "accuracy": 0.2,
+        "macro_precision": 0.5,
+        "macro_recall": 0.2,
+        "macro_f1": 0.2708
+      },
+      "disease_masked": null,
+      "joint_masked": null
+    }
+  },
+  "promotion_gates": {
+    "protected_v1_test_species_acc": {
+      "required": 0.96,
+      "actual": 0.9937,
+      "passed": true
+    },
+    "protected_v1_test_joint_acc": {
+      "required": 0.95,
+      "actual": 0.9649,
+      "passed": true
+    },
+    "v2_test_species_acc": {
+      "required": 0.88,
+      "actual": 0.9194,
+      "passed": true
+    },
+    "v2_test_species_macro_f1": {
+      "required": 0.78,
+      "actual": 0.8316,
+      "passed": true
+    },
+    "v2_test_user30_species_acc": {
+      "required": 0.72,
+      "actual": 0.759,
+      "passed": true
+    },
+    "protected_plantdoc_test_species_acc": {
+      "required": 0.7,
+      "actual": 0.7373,
+      "passed": true
+    },
+    "v2_test_disease_acc_masked": {
+      "required": 0.92,
+      "actual": 0.9467,
+      "passed": true
+    },
+    "v2_test_disease_macro_f1_masked": {
+      "required": 0.86,
+      "actual": 0.9024,
+      "passed": true
+    }
+  }
+}

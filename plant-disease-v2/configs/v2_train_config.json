@@ -1,0 +1,48 @@
+{
+  "experiment_name": "planthealth_v2_multitask_efficientnet_b0",
+  "seed": 42,
+  "image_size": [224, 224],
+  "batch_size": 32,
+  "backbone": "EfficientNetB0",
+  "weights": "imagenet",
+  "preprocessing_mode": "efficientnet",
+  "num_species": 40,
+  "num_diseases": 21,
+  "dropout_rate": 0.30,
+  "loss_weights": {
+    "species": 1.0,
+    "disease": 1.0
+  },
+  "sampling": {
+    "strategy": "source_balanced",
+    "plantvillage_cap": 10000,
+    "user_30_species_multiplier": 1,
+    "plantdoc_multiplier": 4
+  },
+  "stage1": {
+    "max_epochs": 8,
+    "learning_rate": 0.001,
+    "early_stopping_patience": 3,
+    "lr_reduce_patience": 2,
+    "lr_reduce_factor": 0.5,
+    "min_lr": 1e-5
+  },
+  "stage2": {
+    "max_epochs": 15,
+    "unfreeze_from_layer": "block6a_expand_conv",
+    "keep_backbone_bn_frozen": true,
+    "learning_rate": 1e-5,
+    "early_stopping_patience": 4,
+    "lr_reduce_patience": 2,
+    "lr_reduce_factor": 0.5,
+    "min_lr": 1e-7
+  },
+  "selection_objective": {
+    "weights": {
+      "species_macro_f1": 0.40,
+      "user30_species_acc": 0.25,
+      "plantdoc_species_acc": 0.15,
+      "disease_macro_f1": 0.20
+    }
+  }
+}

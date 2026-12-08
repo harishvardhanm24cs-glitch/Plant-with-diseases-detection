@@ -1,0 +1,20 @@
+{
+  "checkpoint": "models\\custom_cnn_best.keras",
+  "sha256": "a0b63a6f89a93ead6b8abf03436f94e98c05533896f03ed2fe09801c6792a046",
+  "val": {
+    "count": 8145,
+    "cm_sum": 8145,
+    "accuracy": 0.9556,
+    "macro_precision": 0.941,
+    "macro_recall": 0.9509,
+    "macro_f1": 0.9403
+  },
+  "test": {
+    "count": 8145,
+    "cm_sum": 8145,
+    "accuracy": 0.9552,
+    "macro_precision": 0.9326,
+    "macro_recall": 0.9475,
+    "macro_f1": 0.9344
+  }
+}
